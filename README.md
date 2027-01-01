@@ -1,5 +1,34 @@
 # JavaScript Basics
 
+`JAVASCRIPT` · `DOM`
+
+Browser exercises covering document inspection and event handling.
+
+## How it works
+
+DOM1 inspects body child nodes. Whitespace can make the first child a text node. Run the scripts individually after loading a test document.
+
+**HTML document → DOM query → Console**
+
+[Start with the source](DOM1.js) · [Related implementation](EVENTS1.js)
+
+## Suggested validation
+
+Load a body with leading whitespace and compare childNodes with children before testing event callbacks.
+
+## Review note
+
+No HTML fixture in the tree makes DOM assumptions hard to repeat. Add one minimal page per selector set.
+
+---
+
+[Gagandeep L S](https://github.com/Gagandeep-25) · [Project files](https://github.com/Gagandeep-25/javascript_basics)
+
+---
+
+<details>
+<summary>Original project notes and supporting material</summary>
+
 ## Overview
 
 This repository contains **JavaScript fundamentals** and basic programming concepts. It includes examples and exercises for learning JavaScript programming basics.
@@ -78,3 +107,5 @@ MIT License
 ## Author
 
 Gagandeep-25
+
+</details>
